@@ -3,41 +3,56 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Wallpaper Hub</title>
-  <link rel="stylesheet" href="style.css"/>
+
+  <title>Wallpaper App</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
+
 <body>
 
   <header>
     <h1>Wallpaper Hub</h1>
 
-    <input type="text" id="search" placeholder="Search wallpapers...">
+    <div class="search-box">
+      <input type="text" placeholder="Search wallpapers...">
+      <button>
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+    </div>
   </header>
 
-  <div class="gallery">
+  <section class="wallpapers">
 
+    <div class="card:>
+      <img src="https://picsum.photos/300/500?1">
+
+    <a herf="wallpaper.jpg"dowload>download</a></a>
+    <i class="fa-solid fa-download"></i></i>
     <div class="card">
-      <img src="https://picsum.photos/400/250?1" alt="">
-      <a href="https://picsum.photos/1920/1080?1" download>
-        <button>Download</button>
-      </a>
+      <img src="https://picsum.photos/300/500?2">
+     <a herf="wallpaper.jpg"dowload>download</a></a>
+    <i class="fa-solid fa-download"></i></i>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/300/500?3">
+     <a herf="wallpaper.jpg"dowload>download</a></a>
+    <i class="fa-solid fa-download"></i></i>
     </div>
 
     <div class="card">
-      <img src="https://picsum.photos/400/250?2" alt="">
-      <a href="https://picsum.photos/1920/1080?2" download>
-        <button>Download</button>
-      </a>
-    </div>
-
-    <div class="card">
-      <img src="https://picsum.photos/400/250?3" alt="">
-      <a href="https://picsum.photos/1920/1080?3" download>
-        <button>Download</button>
-      </a>
-    </div>
-
-  </div>
+      <img src="https://picsum.photos/300/500?4">
+     <a herf="wallpaper.jpg"dowload>download</a></a>
+    <i class="fa-solid fa-download"></i></i>
+    <div>
+    <img src="https://picsum.photos/300/500?5">
+     <a herf="wallpaper.jpg"dowload>download</a></a>
+    <i class="fa-solid fa-download"></i></i>
+  </section>
 
 <script src="script.js"></script>
 </body>
