@@ -131,14 +131,6 @@ html{
 .wallpaper img:hover{
     transform:scale(1.05);
 }
-#topBtn{
-  position:fixed;
-  bottom:20px;
-  right:20px;
-  padding:15px;
-  border:none;
-  border-radius:50%;
-  background:#170f0f;
-  color:white;
-  cursor:pointer;
-}
+
+
+
